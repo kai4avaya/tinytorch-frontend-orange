@@ -65,7 +65,7 @@ export function CardsShare() {
                   </div>
                 </div>
                 <Select defaultValue="edit">
-                  <SelectTrigger className="ml-auto pr-2" aria-label="Edit" size="sm">
+                  <SelectTrigger className="ml-auto pr-2 h-8 text-xs" aria-label="Edit">
                     <SelectValue placeholder="Select" />
                   </SelectTrigger>
                   <SelectContent align="end">
